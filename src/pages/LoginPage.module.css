@@ -1,0 +1,237 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: var(--bg-base);
+  background-image: 
+    radial-gradient(circle at 10% 10%, rgba(245, 200, 66, 0.05), transparent 30%),
+    radial-gradient(circle at 90% 90%, rgba(124, 92, 252, 0.05), transparent 30%),
+    linear-gradient(135deg, #0d0f14 0%, #161920 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 40px;
+  padding: 48px 40px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  position: relative;
+  z-index: 10;
+  animation: slideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+.brand {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandIcon {
+  font-size: 36px;
+  filter: drop-shadow(0 0 10px #f97316);
+  color: #f97316;
+}
+
+.brandName {
+  font-size: 44px;
+  font-weight: 900;
+  color: #f5c842;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.brandTagline {
+  font-size: 16px;
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* Role Tabs */
+.roleTabs {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.roleTab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: transparent;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+
+.roleTab:hover {
+  background: var(--bg-elevated);
+  border-color: var(--border-bright);
+}
+
+.roleTab.roleActive {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: var(--accent-blue);
+  color: #fff;
+}
+
+.roleIcon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.errorBanner {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--accent-red);
+  color: var(--accent-red);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-disabled);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.input {
+  width: 100%;
+  padding: 16px 20px;
+  background: #1a1b21;
+  border: 1px solid #2d2e37;
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 15px;
+  transition: all var(--transition);
+  outline: none;
+}
+
+.input::placeholder {
+  color: #4b4c53;
+}
+
+.input:focus {
+  border-color: #3b82f6;
+  background: #202129;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.loginBtn {
+  margin-top: 8px;
+  padding: 16px;
+  background: #f5c842;
+  border: none;
+  border-radius: var(--radius-md);
+  color: #0d0f14;
+  font-size: 20px;
+  font-weight: 900;
+  transition: all var(--transition);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loginBtn:hover:not(:disabled) {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(245, 200, 66, 0.4);
+}
+
+.loginBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.loginBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid rgba(0,0,0,0.1);
+  border-top-color: #0d0f14;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Demo Credits */
+.demoCredits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.demoCode {
+  color: var(--accent-blue);
+  font-weight: 700;
+}
+
+.demoSep {
+  opacity: 0.3;
+}
+
+.demoItem {
+  white-space: nowrap;
+}

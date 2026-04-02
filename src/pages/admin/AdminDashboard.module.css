@@ -1,0 +1,87 @@
+.page {
+  display: flex; flex-direction: column; gap: 20px;
+}
+
+/* ── Stat cards ── */
+.statsRow {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+}
+
+.statCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex; align-items: center; justify-content: space-between;
+  transition: all var(--transition);
+}
+.statCard:hover { border-color: var(--border-bright); transform: translateY(-2px); }
+
+.statInfo { display: flex; flex-direction: column; }
+.statLabel { font-size: 10px; font-weight: 800; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.statValue { font-size: 24px; font-weight: 900; color: var(--text-primary); letter-spacing: -0.5px; margin-bottom: 2px; }
+.statSub { font-size: 11px; font-weight: 600; }
+.statIcon { font-size: 24px; opacity: 0.6; }
+
+/* ── Generic Card ── */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+
+.cardHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.cardTitle { font-size: 14px; font-weight: 800; color: var(--text-primary); }
+.cardMeta { font-size: 10px; color: var(--text-muted); padding: 3px 8px; background: var(--bg-elevated); border-radius: 99px; }
+
+/* ── Row 2 ── */
+.row2 { display: grid; grid-template-columns: 1fr 340px; gap: 16px; }
+
+.chart { width: 100%; height: 140px; display: block; }
+
+.txnList { display: flex; flex-direction: column; gap: 1px; }
+
+.txnRow {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 4px; border-radius: var(--radius-md);
+  transition: all var(--transition);
+}
+.txnRow:hover { background: var(--bg-elevated); }
+
+.txnIconWrap {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: var(--bg-elevated); border: 1px solid var(--border-default);
+  display: flex; align-items: center; justify-content: center; font-size: 14px;
+}
+
+.txnItems { flex: 1; }
+.txnId { font-size: 12px; font-weight: 700; color: var(--text-primary); }
+.txnMeta { font-size: 11px; color: var(--text-muted); }
+.txnAmt { font-size: 13px; font-weight: 800; color: var(--accent-gold); white-space: nowrap; }
+
+/* ── Row 3 ── */
+.row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.catList { display: flex; flex-direction: column; gap: 12px; }
+.catRow { display: flex; align-items: center; gap: 10px; }
+.catLabel { font-size: 12px; color: var(--text-secondary); width: 80px; }
+.catBar { flex: 1; height: 6px; background: var(--bg-elevated); border-radius: 99px; overflow: hidden; }
+.catFill { height: 100%; border-radius: 99px; transition: width 1s cubic-bezier(0.4, 0, 0.2, 1); }
+.catVal { font-size: 12px; font-weight: 700; color: var(--text-muted); width: 44px; text-align: right; }
+
+.healthList { display: flex; flex-direction: column; gap: 8px; }
+.healthRow { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: var(--bg-elevated); border: 1px solid var(--border-default); border-radius: var(--radius-md); }
+.healthIcon { font-size: 14px; width: 20px; text-align: center; }
+.healthInfo { flex: 1; }
+.healthLabel { font-size: 13px; font-weight: 700; color: var(--text-primary); }
+.healthStatus { font-size: 12px; font-weight: 800; }
+.healthBarWrap { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: flex-end; }
+.healthMiniBar { width: 40px; height: 4px; background: rgba(255,255,255,0.05); border-radius: 99px; overflow: hidden; }
+.healthMiniFill { height: 100%; }
+
+.feedList { display: flex; flex-direction: column; gap: 12px; }
+.feedItem { display: flex; align-items: flex-start; gap: 10px; position: relative; }
+.feedDot { width: 8px; height: 8px; border-radius: 50%; margin-top: 4px; flex-shrink: 0; }
+.feedMsg { font-size: 12px; font-weight: 600; color: var(--text-secondary); flex: 1; line-height: 1.3; }
+.feedTime { font-size: 11px; font-weight: 700; color: var(--text-muted); white-space: nowrap; }

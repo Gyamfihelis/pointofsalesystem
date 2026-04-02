@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Admin User",
+      "role": "admin"
+    },
+    {
+      "id": "usr_002",
+      "username": "manager",
+      "password": "mgr123",
+      "name": "Store Manager",
+      "role": "manager"
+    },
+    {
+      "id": "usr_003",
+      "username": "cashier",
+      "password": "cash123",
+      "name": "Cashier One",
+      "role": "cashier"
+    }
+  ],
+  "products": [],
+  "orders": [],
+  "settings": {
+    "taxRate": 10,
+    "currency": "GHS"
+  }
+}
